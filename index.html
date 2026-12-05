@@ -1,385 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Amir Fouad — Sales Consultant, Computer Scientist, Digital Banking & IT Solutions." />
-  <title>Amir Fouad — Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="cursor-dot"></div>
-  <div class="cursor-ring"></div>
-
-  <header  class="topbar">
-    <a class="brand" href="#home">AF<span>.</span></a>
-    <nav  class="nav-pill" aria-label="Main navigation">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="mini-contact" href="tel:+9647707609740">Let's talk <span>↗</span></a>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span></span> SALES • BANKING • IT • DIGITAL</p>
-        <h1>Hi, I'm<br><em>Amir Fouad.</em></h1>
-        <p class="hero-text">
-          Sales Consultant and Computer Scientist working across public-sector banking,
-          digital banking, customer support, IT solutions, and web development.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-light" href="#work">Explore my work <span>↘</span></a>
-          <a class="btn btn-outline" href="AMIR_FOUAD_CV.pdf" target="_blank" rel="noopener">Resume <span>↗</span></a>
-        </div>
-        <div class="hero-meta">
-          <div><strong>15K+</strong><span>debit cards supported</span></div>
-          <div><strong>20K+</strong><span>documents processed & archived</span></div>
-        </div>
-      </div>
-
-      <div class="hero-visual reveal">
-        <div class="portrait-frame">
-          <div class="portrait-placeholder">
-
-<div class="video-container">
-
-    <video
-        id="myVideo"
-        playsinline
-        preload="auto"
-        width="100%">
-        <source src="amvideo.MP4" type="video/mp4">
-    </video>
-
-    <button id="playButton" class="play-button">▶</button>
-
-</div>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Amir Fouad Jalal: Sales Consultant at the National Bank of Iraq and computer science graduate. 20,000+ debit cards delivered, web projects and digital banking tools.">
+<title>Amir Fouad Jalal — Banker × Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-.video-container {
-    position: relative;
-    width: 100%;
-}
-
-.video-container video {
-    display: block;
-    width: 100%;
-}
-
-.play-button {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-
-    width: 70px;
-    height: 70px;
-
-    border: 0;
-    border-radius: 50%;
-
-    background: rgba(0, 0, 0, 0.75);
-    color: white;
-
-    font-size: 30px;
-    cursor: pointer;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    z-index: 10;
-}
-
-.play-button:hover {
-    background: rgba(0, 0, 0, 0.9);
-}
-
-.play-button.hidden {
-    display: none;
-}
+:root{--bg:#f4f3ee;--ink:#14151a;--mut:#5d6070;--card:rgba(255,255,255,.65);--line:rgba(20,21,26,.12);--a:#b8860b;--a2:#e8b923;--glow:rgba(232,185,35,.35);
+--sans:'Space Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07080c;--ink:#f1f2f6;--mut:#9a9eb0;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.1)}}
+:root[data-theme="dark"]{--bg:#07080c;--ink:#f1f2f6;--mut:#9a9eb0;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.1)}
+body[data-mode="dev"]{--a:#0a9e7a;--a2:#2de2b4;--glow:rgba(45,226,180,.35)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body[data-mode="dev"]{--a:#2de2b4}:root:not([data-theme="light"]) body{--a:#e8b923}:root:not([data-theme="light"]) body[data-mode="dev"]{--a:#2de2b4}}
+:root[data-theme="dark"] body{--a:#e8b923}:root[data-theme="dark"] body[data-mode="dev"]{--a:#2de2b4}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5;overflow-x:hidden;transition:background .5s}
+.blob{position:fixed;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none;z-index:0;background:radial-gradient(circle,var(--a2),transparent 65%);transition:background 1s;animation:fl 18s ease-in-out infinite alternate}
+.b1{top:-25vmax;right:-20vmax}.b2{bottom:-30vmax;left:-25vmax;animation-delay:-9s;opacity:.22}
+@keyframes fl{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+main{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 20px 80px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 0;backdrop-filter:blur(14px);margin:0 -20px;padding-inline:20px}
+.logo{font-family:var(--mono);font-weight:500;font-size:14px}.logo b{color:var(--a)}
+.sw{display:flex;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px;position:relative}
+.sw button{all:unset;cursor:pointer;font:500 12px var(--mono);padding:8px 14px;border-radius:99px;position:relative;z-index:1;color:var(--mut);transition:color .3s}
+.sw button.on{color:#07080c}
+.pill{position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:99px;background:linear-gradient(135deg,var(--a2),var(--a));transition:transform .4s cubic-bezier(.7,0,.2,1);box-shadow:0 0 20px var(--glow)}
+body[data-mode="dev"] .pill{transform:translateX(100%)}
+.hero{display:grid;gap:34px;padding:34px 0 20px;align-items:center}
+@media(min-width:800px){.hero{grid-template-columns:1.2fr 1fr;padding-top:70px}}
+.tag{font:500 12px var(--mono);color:var(--a);letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(44px,10vw,92px);line-height:.95;letter-spacing:-.04em;margin:12px 0 18px;font-weight:700}
+h1 span{background:linear-gradient(100deg,var(--ink),var(--a2) 60%,var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:17px;max-width:480px;min-height:5.2em}
+.type{font:500 15px var(--mono);margin-top:18px;min-height:24px}.type i{display:inline-block;width:8px;height:16px;background:var(--a);vertical-align:-2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.cta{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{all:unset;cursor:pointer;padding:13px 22px;border-radius:99px;font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(10px)}
+.btn.p{background:linear-gradient(135deg,var(--a2),var(--a));color:#07080c;border:0;box-shadow:0 8px 30px var(--glow)}
+.stage{perspective:1000px;display:grid;place-items:center}
+.card3d{width:min(100%,340px);aspect-ratio:1.586;position:relative;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.8,.2,1);will-change:transform}
+.face{position:absolute;inset:0;border-radius:22px;padding:22px;backface-visibility:hidden;border:1px solid rgba(255,255,255,.18);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;color:#fff;box-shadow:0 40px 80px -20px var(--glow),0 0 0 1px rgba(0,0,0,.2)}
+.front{background:linear-gradient(135deg,#1a1c26,#0b0c12 55%,#2a2410)}
+body[data-mode="dev"] .front{background:linear-gradient(135deg,#10201d,#070b0a 55%,#0b2a22)}
+.front:before{content:"";position:absolute;inset:-50%;background:conic-gradient(from 0deg,transparent,var(--a2),transparent 30%);opacity:.25;animation:sp 7s linear infinite}
+.front>*{position:relative}
+@keyframes sp{to{transform:rotate(360deg)}}
+.chip{width:44px;height:34px;border-radius:7px;background:linear-gradient(135deg,var(--a2),var(--a));opacity:.9}
+.num{font:500 17px var(--mono);letter-spacing:.14em}.row{display:flex;justify-content:space-between;align-items:flex-end;font:500 11px var(--mono);opacity:.85}
+.back{transform:rotateY(180deg);background:#06100d;font:400 11.5px/1.6 var(--mono);justify-content:center;color:#9df5dc}
+.back em{color:#f5c66b;font-style:normal}
+.hint{text-align:center;font:400 12px var(--mono);color:var(--mut);margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:50px 0}
+.st{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 14px;backdrop-filter:blur(12px)}
+.st b{display:block;font-size:clamp(26px,6vw,44px);letter-spacing:-.03em;color:var(--a)}.st span{font-size:12px;color:var(--mut)}
+h2{font-size:clamp(28px,6vw,44px);letter-spacing:-.03em;margin:64px 0 8px}
+.lead{color:var(--mut);margin-bottom:22px}
+.bento{display:grid;gap:12px}
+@media(min-width:700px){.bento{grid-template-columns:repeat(6,1fr)}.w3{grid-column:span 3}.w2{grid-column:span 2}.w4{grid-column:span 4}}
+.bx{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;backdrop-filter:blur(14px);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.bx:hover{transform:translateY(-4px);border-color:var(--a)}
+.bx small{font:500 11px var(--mono);color:var(--a);text-transform:uppercase;letter-spacing:.08em}
+.bx h3{font-size:19px;margin:6px 0 8px;letter-spacing:-.01em}.bx p,.bx li{color:var(--mut);font-size:14px}.bx ul{padding-left:18px}
+.ch{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.ch span{font:500 12px var(--mono);padding:6px 11px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+.ch span:hover{border-color:var(--a);color:var(--a)}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:20px}
+.tl>div{position:relative;margin-bottom:20px}.tl>div:before{content:"";position:absolute;left:-27px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px var(--bg),0 0 16px var(--glow)}
+.tl b{display:block}.tl span{font:400 12px var(--mono);color:var(--a)}.tl p{color:var(--mut);font-size:14px;margin-top:3px}
+body[data-mode="bank"] .dev-only,body[data-mode="dev"] .bank-only{display:none!important}
+.sitewrap{position:relative}.arr{all:unset;cursor:pointer;position:absolute;top:38%;z-index:5;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:26px;line-height:1;background:var(--ink);color:var(--bg);box-shadow:0 8px 24px rgba(0,0,0,.3);transition:opacity .3s,transform .2s}.arr:hover{transform:scale(1.08)}.arr.l{left:-14px}.arr.r{right:-14px}.arr[disabled]{opacity:0;pointer-events:none}@media(hover:none){.arr{display:none}}
+.sites{cursor:grab;-webkit-overflow-scrolling:touch}.sites.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}.sites.drag .site{pointer-events:none}.sites:focus-visible{outline:2px solid var(--a);outline-offset:4px;border-radius:18px}
+.sites{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;margin:0 -20px;scrollbar-width:none}
+.sites::-webkit-scrollbar{display:none}
+.site{flex:0 0 78%;max-width:290px;user-select:none;-webkit-user-drag:none;scroll-snap-align:start;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:12px;backdrop-filter:blur(14px);transition:transform .3s,border-color .3s;cursor:pointer}
+.site:hover{transform:translateY(-5px);border-color:var(--a)}
+.scr{aspect-ratio:16/10;border-radius:12px;position:relative;overflow:hidden;background:linear-gradient(135deg,#1a1c26,var(--g,#2a2410));display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;color:#fff;font-weight:700;font-size:17px;text-align:center;padding:28px 12px 12px}
+.scr small{font:500 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.scr:before{content:"";position:absolute;top:0;left:0;right:0;height:20px;background:rgba(255,255,255,.12)}
+.scr:after{content:"● ● ●";position:absolute;top:3px;left:8px;font-size:8px;letter-spacing:2px;opacity:.7}
+.site h4{margin:12px 4px 2px;font-size:16px}.site p{margin:0 4px 4px;font:400 12px var(--mono);color:var(--a)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);opacity:0;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:99px;font-size:13px;z-index:50;transition:.4s;pointer-events:none}.toast.on{opacity:1;transform:translate(-50%,0)}
+.term{font:400 13px/1.7 var(--mono);background:#06100d;color:#9df5dc;border-radius:18px;padding:18px;overflow-x:auto;margin-top:20px}
+.term em{color:#f5c66b;font-style:normal}
+.bar{height:6px;border-radius:9px;background:var(--line);margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--a2));transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.rv{opacity:0;transform:translateY(24px);transition:.8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.cont{text-align:center;padding:70px 20px;border-radius:32px;margin-top:70px;background:linear-gradient(135deg,var(--a2),var(--a));color:#07080c;box-shadow:0 30px 80px -20px var(--glow)}
+.mail{margin-top:18px;font:500 15px var(--mono);display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}.mail a{color:inherit}.mail button{all:unset;cursor:pointer;font:500 12px var(--mono);padding:6px 12px;border-radius:99px;border:1px solid rgba(7,8,12,.4)}.mail button:focus-visible,.arr:focus-visible,.btn:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.cont h2{margin:0 0 8px}.cont .btn{background:#07080c;color:#fff;border:0;margin:6px}
+footer{text-align:center;font:400 12px var(--mono);color:var(--mut);margin-top:36px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+</head>
+<body data-mode="bank">
+<div class="blob b1"></div><div class="blob b2"></div>
+<main>
+<nav><div class="logo"><b>&lt;</b>amir<b>/&gt;</b></div>
+<div class="sw" role="tablist"><div class="pill"></div><button class="on" data-m="bank">Banker</button><button data-m="dev">Developer</button></div></nav>
 
-<script>
-const video = document.getElementById("myVideo");
-const playButton = document.getElementById("playButton");
+<section class="hero">
+<div>
+<div class="tag">Sulaymaniyah · Iraq · Available</div>
+<h1>Amir<br><span>Fouad Jalal</span></h1>
+<p class="sub bank-only">Sales Consultant in public-sector banking at the National Bank of Iraq. I turn banking into something people actually understand.</p>
+<p class="sub dev-only">Computer Science graduate who builds. Databases, web apps, AI vision, and the code that keeps real banking moving.</p>
+<div class="type" id="type"></div>
+<div class="cta"><a class="btn p" href="#work">See my work</a><a class="btn" href="mailto:amirfouadjalal@gmail.com">Email me</a></div>
+</div>
+<div class="stage"><div class="card3d" id="card">
+<div class="face front"><div style="display:flex;justify-content:space-between;align-items:center"><div class="chip"></div><b style="font:500 12px var(--mono)">NBI × DEV</b></div>
+<div class="num" id="num" style="transition:opacity .3s">20,000+ CARDS</div>
+<div class="row"><div>AMIR F. JALAL<br>BSc COMPUTER SCIENCE</div><div>VALID<br>∞</div></div></div>
+<div class="face back"><div><em>const</em> amir = {<br>&nbsp;role: <em>"Banker + Dev"</em>,<br>&nbsp;cards: <em>"20,000+"</em>,<br>&nbsp;docs: <em>20000</em>,<br>&nbsp;stack: [<em>"PHP"</em>,<em>"SQL"</em>,<em>"JS"</em>],<br>&nbsp;next: <em>"you?"</em><br>};</div></div>
+</div><div class="hint">tap the card · it flips</div></div>
+</section>
 
+<section class="stats rv">
+<div class="st bank-only"><b data-n="20000">0</b><span>debit cards delivered</span></div>
+<div class="st bank-only"><b data-n="20000">0</b><span>documents archived</span></div>
+<div class="st bank-only"><b data-n="7">0</b><span>years in tech &amp; ops</span></div>
+<div class="st dev-only"><b data-n="9">0</b><span>projects shipped</span></div>
+<div class="st dev-only"><b data-n="7">0</b><span>courses &amp; certificates</span></div>
+<div class="st dev-only"><b data-n="6">0</b><span>languages &amp; stacks</span></div>
+</section>
 
-// ------------------------------------
-// TRY AUTOPLAY WITH SOUND
-// ------------------------------------
-window.addEventListener("load", async () => {
+<span id="work"></span>
+<div class="bank-only"><h2 class="rv">Banking impact</h2>
+<p class="lead rv">What I do every day at the National Bank of Iraq.</p>
+<div class="bento rv">
+<div class="bx w4"><small>Banking · NBI</small><h3>Customer Information &amp; Digital Banking Hub</h3><p>A Linktree-style hub, Google Maps ATM and branch guides, and short videos on card activation, ATM withdrawals and the mobile app. Built so customers stop needing to ask.</p><div class="ch"><span>Linktree</span><span>Google Maps</span><span>Video</span><span>UX</span></div><a class="btn p" style="margin-top:16px;display:inline-block" href="https://linktr.ee/NBISALIM" target="_blank" rel="noopener">Open my NBI Linktree ↗</a></div>
+<div class="bx w2"><small>Numbers</small><h3>20,000+ cards</h3><p>Distributed and supported.</p><h3 style="margin-top:14px">20,000 documents</h3><p>Processed and archived.</p></div>
+</div></div>
 
-    video.muted = false;
+<div class="dev-only"><h2 class="rv">Websites I built</h2>
+<p class="lead rv">Swipe, drag or use the arrows. Tap a block to open the live site.</p>
+<div class="sitewrap rv"><button class="arr l" type="button" aria-label="Previous site">‹</button><button class="arr r" type="button" aria-label="Next site">›</button>
+<div class="sites" id="sites" tabindex="0">
+<a class="site" href="https://aamirfouad.github.io/landing_booking/" target="_blank" rel="noopener"><div class="scr" style="--g:#1b4965"><small>Web App</small>Landing Booking</div><h4>Landing Booking</h4><p>aamirfouad.github.io/landing_booking ↗</p></a>
+<a class="site" href="https://aamirfouad.github.io/Card_Vault/" target="_blank" rel="noopener"><div class="scr" style="--g:#2b2d42"><small>FinTech UI</small>Card Vault</div><h4>Card Vault</h4><p>aamirfouad.github.io/Card_Vault ↗</p></a>
+<a class="site" href="https://aamirfouad.github.io/runakemb/" target="_blank" rel="noopener"><div class="scr" style="--g:#5c3a21"><small>Embroidery</small>Runak Emb</div><h4>Runak Emb</h4><p>aamirfouad.github.io/runakemb ↗</p></a>
+<a class="site" href="https://aamirfouad.github.io/otsimokrd/" target="_blank" rel="noopener"><div class="scr" style="--g:#1f4e3d"><small>Kurdish Web</small>Otsimokrd</div><h4>Otsimokrd</h4><p>aamirfouad.github.io/otsimokrd ↗</p></a>
+<a class="site" href="https://aamirfouad.github.io/naxshirunak/" target="_blank" rel="noopener"><div class="scr" style="--g:#4a2545"><small>Design Showcase</small>Naxshi Runak</div><h4>Naxshi Runak</h4><p>aamirfouad.github.io/naxshirunak ↗</p></a>
+<a class="site" href="https://linktr.ee/NBISALIM" target="_blank" rel="noopener"><div class="scr" style="--g:#0a3d2e"><small>Banking Hub</small>NBI Digital Hub</div><h4>NBI Linktree</h4><p>linktr.ee/NBISALIM ↗</p></a>
+</div></div>
 
-    try {
+<h2 class="rv">Projects</h2>
+<div class="bento rv">
+<div class="bx w2"><small>AI</small><h3>Human Pose Detection</h3><p>Real-time body tracking from a plain webcam.</p><div class="ch"><span>Python</span><span>CV</span></div></div>
+<div class="bx w2"><small>Database</small><h3>Hospital Lab System</h3><p>Patients, tests, billing, invoices, search and reports.</p><div class="ch"><span>SQL</span><span>Reports</span></div></div>
+<div class="bx w4"><small>Full-stack</small><h3>Multi-Platform Game Store</h3><p>Responsive e-commerce for PC, PlayStation, Xbox and mobile games. User login, admin dashboard, filtering, orders and database integration.</p><div class="ch"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div></div>
+</div></div>
 
-        await video.play();
+<div class="bank-only"><h2 class="rv">Journey</h2>
+<div class="tl rv">
+<div><span>SEP 2025 – NOW</span><b>Sales Consultant · National Bank of Iraq</b><p>Public-sector onboarding, debit cards, ATM and mobile banking support.</p></div>
+<div><span>JAN – NOV 2025</span><b>Founder · Rifal Iraq Online</b><p>Built a custom clothing brand: orders, branding and social sales.</p></div>
+<div><span>JUL 2022 – MAR 2025</span><b>IT Support &amp; Data Entry · Safin Hospital</b><p>Fixed hardware and software, maintained the network gear, kept lab records accurate.</p></div>
+<div><span>2019 – NOW</span><b>Embroidery Machine Operator · Runak</b><p>Programmed designs in Wilcom and ran production with precision.</p></div>
+<div><span>2019 – 2023</span><b>BSc Computer Science · University of Sulaymaniyah</b><p>AI &amp; ML, security, databases, algorithms, mobile development.</p></div>
+</div></div>
 
-        // Browser allowed sound autoplay
-        playButton.classList.add("hidden");
-
-    } catch (error) {
-
-        // Browser blocked autoplay
-        // DO NOT play muted
-        playButton.classList.remove("hidden");
-
-        console.log("Autoplay with sound was blocked.");
-    }
-
-});
-
-
-// ------------------------------------
-// USER CLICKS PLAY BUTTON
-// ------------------------------------
-playButton.addEventListener("click", async () => {
-
-    // Make absolutely sure sound is enabled
-    video.muted = false;
-
-    try {
-
-        await video.play();
-
-        // Successfully started
-        playButton.classList.add("hidden");
-
-    } catch (error) {
-
-        console.log("Manual playback failed:", error);
-
-        // Keep button visible
-        playButton.classList.remove("hidden");
-    }
-
-});
-
-
-// ------------------------------------
-// VIDEO FINISHED
-// ------------------------------------
-video.addEventListener("ended", () => {
-
-    playButton.classList.remove("hidden");
-
-});
-</script>
-
+<h2 class="rv">Toolbox</h2>
+<div class="bento rv">
+<div class="bx w3 dev-only"><small>Technical</small><div class="ch"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>VBA</span><span>Linux</span><span>Networking</span></div>
+<div class="bar"><i data-w="82"></i></div></div>
+<div class="bx w3 bank-only"><small>Banking &amp; Business</small><div class="ch"><span>Customer Service</span><span>Banking Ops</span><span>Risk &amp; Compliance</span><span>Digital Banking</span><span>Sales</span></div>
+<div class="bar"><i data-w="90"></i></div></div>
+<div class="bx w3"><small>Creative</small><div class="ch"><span>Photoshop</span><span>Illustrator</span><span>Canva</span><span>Wilcom E4.2</span></div></div>
+<div class="bx w3"><small>Languages</small><div class="ch"><span>Kurdish · Native</span><span>English</span><span>Arabic</span><span>Turkish · learning</span></div></div>
 </div>
 
+<div class="term dev-only rv in"><em>$</em> whoami<br>amir — banker who ships code<br><em>$</em> cat certs.txt<br>Generative AI with LLMs (Coursera)<br>Full-Stack Bootcamp (Udemy)<br>Banking Fundamentals (Career Gate 2026)</div>
+
+<section class="cont rv" id="contact">
+<h2>Let’s build something.</h2><p style="margin-bottom:18px">Banking solutions, web projects, digital tools.</p>
+<a class="btn" href="https://linktr.ee/NBISALIM" target="_blank" rel="noopener">NBI Linktree</a><a class="btn" href="mailto:amirfouadjalal@gmail.com">Email me</a><a class="btn" href="tel:+9647707609740">Call</a>
+<p class="mail"><a href="mailto:amirfouadjalal@gmail.com">amirfouadjalal@gmail.com</a><button type="button" id="copyMail" aria-label="Copy email address">Copy</button></p>
+</section>
+<footer>© 2026 Amir Fouad Jalal · made in Sulaymaniyah</footer>
+</main>
 <script>
-    const video = document.getElementById("myVideo");
+const B=document.body,card=document.getElementById('card');let flip=0,tx=0,ty=0;
+const lines={bank:["Public-sector banking","Digital banking guides","Customer-first service"],dev:["const goal = 'build';","SELECT * FROM impact;","git commit -m 'ship it'"]};
+let li=0,ci=0,del=false;
+function draw(){card.style.transform=`rotateX(${ty}deg) rotateY(${tx+flip}deg)`}
+card.addEventListener('click',()=>{flip=flip?0:180;draw()});
+addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;tx=(e.clientX/innerWidth-.5)*24;ty=-(e.clientY/innerHeight-.5)*20;draw()});
+addEventListener('deviceorientation',e=>{if(e.gamma==null)return;tx=Math.max(-18,Math.min(18,e.gamma/2));ty=Math.max(-14,Math.min(14,(e.beta-45)/3));draw()});
+function type(){const m=B.dataset.mode,s=lines[m][li%3],t=document.getElementById('type');
+t.innerHTML=(m==='dev'?'> ':'')+s.slice(0,ci)+'<i></i>';
+if(!del&&ci<s.length)ci++;else if(!del){del=true;return setTimeout(type,1400)}else if(ci>0)ci--;else{del=false;li++}
+setTimeout(type,del?30:65)}type();
+document.querySelectorAll('.sw button').forEach(b=>b.onclick=()=>{B.dataset.mode=b.dataset.m;document.querySelectorAll('.sw button').forEach(x=>x.classList.toggle('on',x===b));li=0;ci=0;del=false;flip=b.dataset.m==='dev'?180:0;draw()});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+e.target.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1600);el.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString()+(n>100?'+':'+');if(p<1)requestAnimationFrame(f)})(t0)});
+e.target.querySelectorAll('[data-w]').forEach(el=>el.style.width=el.dataset.w+'%');io.unobserve(e.target)}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const nm={bank:['20,000+ CARDS','20,000 DOCUMENTS'],dev:['</> 9 PROJECTS','GITHUB PAGES · WEB']};let ni=0;
+setInterval(()=>{const e=document.getElementById('num');e.style.opacity=0;setTimeout(()=>{ni++;e.textContent=nm[B.dataset.mode][ni%2];e.style.opacity=1},300)},2600);
+const tt=document.createElement('div');tt.className='toast';tt.textContent='This site is coming soon';document.body.appendChild(tt);
+document.querySelectorAll('[data-soon]').forEach(a=>a.onclick=e=>{e.preventDefault();tt.classList.add('on');setTimeout(()=>tt.classList.remove('on'),2200)});
 
-    video.muted = false;
-
-    video.play().catch(error => {
-        console.log("Autoplay blocked:", error);
-    });
+const st=document.getElementById('sites'),ar=document.querySelectorAll('.arr');
+function upd(){const m=st.scrollWidth-st.clientWidth-4;ar[0].disabled=st.scrollLeft<4;ar[1].disabled=st.scrollLeft>=m}
+function go(d){const w=st.querySelector('.site').offsetWidth+12;st.scrollBy({left:d*w,behavior:'smooth'})}
+ar[0].onclick=()=>go(-1);ar[1].onclick=()=>go(1);st.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+st.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+let dn=0,sx=0,sl=0,moved=0;
+st.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn=1;moved=0;sx=e.clientX;sl=st.scrollLeft});
+addEventListener('pointermove',e=>{if(!dn)return;const d=e.clientX-sx;if(Math.abs(d)>5){moved=1;st.classList.add('drag')}if(moved)st.scrollLeft=sl-d});
+addEventListener('pointerup',()=>{if(!dn)return;dn=0;st.classList.remove('drag');if(moved)go(0)});
+st.addEventListener('click',e=>{if(moved){e.preventDefault();moved=0}},true);
+document.getElementById('copyMail').onclick=()=>{const t='amirfouadjalal@gmail.com';(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(()=>{}).finally(()=>{tt.textContent='Email copied';tt.classList.add('on');setTimeout(()=>tt.classList.remove('on'),1800)})};
 </script>
-          
-          
-        </div>
-        <div class="floating-card card-one"><span>01</span><b>Banking</b><small>Public Sector</small></div>
-        <div class="floating-card card-two"><span>02</span><b>Technology</b><small>IT & Web</small></div>
-      </div>
-    </section>
-
-    <section class="marquee" aria-label="Areas of expertise">
-      <div class="marquee-track">
-        <span>PUBLIC SECTOR BANKING</span><i>✦</i>
-        <span>DIGITAL BANKING</span><i>✦</i>
-        <span>IT SUPPORT</span><i>✦</i>
-        <span>WEB DEVELOPMENT</span><i>✦</i>
-        <span>SALES & CUSTOMER SUPPORT</span><i>✦</i>
-        <span>PUBLIC SECTOR BANKING</span><i>✦</i>
-      </div>
-    </section>
-
-    <section class="section work" id="work">
-      <div class="section-heading reveal">
-        <p class="eyebrow"><span></span> SELECTED WORK</p>
-        <h2>Things I've<br><em>worked on.</em></h2>
-      </div>
-
-      <div class="project-grid">
-        <article class="project project-large reveal">
-          <div class="project-number">01</div>
-          <div class="project-icon">◌</div>
-          <div class="project-content">
-            <p>Digital Banking Resources</p>
-            <h3>Customer Support<br>Hub</h3>
-            <span>Linktree • Google Maps • Guides • Videos</span>
-          </div>
-        </article>
-
-        <article class="project project-dark reveal">
-          <div class="project-number">02</div>
-          <div class="project-icon">⌁</div>
-          <div class="project-content">
-            <p>AI / Computer Vision</p>
-            <h3>Human Pose<br>Detection</h3>
-            <span>Real-time webcam pose tracking</span>
-          </div>
-        </article>
-
-        <article class="project project-light reveal">
-          <div class="project-number">03</div>
-          <div class="project-icon">⌘</div>
-          <div class="project-content">
-            <p>Hospital Systems</p>
-            <h3>Laboratory<br>Management</h3>
-            <span>Patients • Tests • Billing • Reports</span>
-          </div>
-        </article>
-
-        <article class="project project-outline reveal">
-          <div class="project-number">04</div>
-          <div class="project-icon">▣</div>
-          <div class="project-content">
-            <p>Web Development</p>
-            <h3>Multi-Platform<br>Game Store</h3>
-            <span>Responsive e-commerce • Database • Admin</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section about" id="about">
-      <div class="about-image reveal">
-        <div class="about-photo-placeholder">AMIR<br><em>FOUAD</em></div>
-        <div class="stamp">COMPUTER<br>SCIENTIST<br>×<br>SALES</div>
-      </div>
-      <div class="about-copy reveal">
-        <p class="eyebrow"><span></span> ABOUT ME</p>
-        <h2>Where business<br>meets <em>technology.</em></h2>
-        <p>
-          I combine a Computer Science background with practical experience in public-sector
-          banking, sales support, customer onboarding, digital banking, IT support, data
-          management, and web development.
-        </p>
-        <p>
-          At National Bank of Iraq, I support public-sector customers with banking services,
-          debit cards, activation, ATM services, and mobile banking while also creating
-          customer-facing digital resources.
-        </p>
-        <a class="text-link" href="#contact">Let's work together <span>↗</span></a>
-      </div>
-    </section>
-
-    <section class="section experience" id="experience">
-      <div class="section-heading reveal">
-        <p class="eyebrow"><span></span> EXPERIENCE</p>
-        <h2>A timeline of<br><em>my journey.</em></h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="time">2025 — PRESENT</div>
-          <div><h3>Sales Consultant — Public Sector</h3><p>National Bank of Iraq</p><small>Banking services • onboarding • debit cards • digital banking • customer support</small></div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="time">2025</div>
-          <div><h3>Founder & Owner</h3><p>Rifal Iraq Online</p><small>Online sales • customer communication • orders • branding • operations</small></div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="time">2022 — 2025</div>
-          <div><h3>IT Support Technician & Data Entry</h3><p>Safin Private Hospital</p><small>Hardware/software support • systems • data processing • records</small></div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="time">2019 — PRESENT</div>
-          <div><h3>Embroidery Machine Operator</h3><p>Runak Embroidery</p><small>Computerized embroidery • design preparation • troubleshooting • production</small></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section skills" id="skills">
-      <div class="section-heading reveal">
-        <p class="eyebrow"><span></span> SKILLS & TOOLS</p>
-        <h2>What I<br><em>work with.</em></h2>
-      </div>
-      <div class="skills-layout">
-        <div class="skill-cloud reveal">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL / SQL</span>
-          <span>VBA</span><span>IT Support</span><span>Networking</span><span>Windows</span><span>Linux</span>
-          <span>Photoshop</span><span>Illustrator</span><span>Canva</span><span>Wilcom E4.2</span>
-          <span>Banking Operations</span><span>Sales Support</span>
-        </div>
-        <div class="education reveal">
-          <p class="label">EDUCATION</p>
-          <h3>B.Sc. Computer Science</h3>
-          <p>University of Sulaymaniyah<br>2019 — 2023</p>
-          <hr>
-          <p class="label">PROFESSIONAL DEVELOPMENT</p>
-          <h3>Fundamentals of Banking & Modern Banking Skills</h3>
-          <p>Career Gate for Professional Development • 2026</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <div class="contact-inner reveal">
-        <p class="eyebrow"><span></span> GET IN TOUCH</p>
-        <h2>Have an idea?<br><em>Let's talk.</em></h2>
-        <a class="email" href="mailto:amirfouadjalal@gmail.com">amirfouadjalal@gmail.com</a>
-        <div class="contact-details">
-      <a href="tel:+9647707609740">+964 770 760 9740</a>
-
-      <a href="https://www.linkedin.com/in/amir-fouad-714704199?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" style="color: var(--accent);">LinkedIn ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <script>
-    const avatar = document.getElementById('avatar');
-
-    // Preload directional images to avoid flickering
-    const images = {
-      center: 'center.png',
-      left: 'left.png',
-      right: 'right.png',
-      up: 'up.png',
-      down: 'down.png'
-    };
-
-    Object.values(images).forEach(src => {
-      const img = new Image();
-      img.src = src;
-    });
-
-    document.addEventListener('mousemove', (e) => {
-      const { clientX, clientY } = e;
-      const { innerWidth, innerHeight } = window;
-
-      const xPercent = clientX / innerWidth;
-      const yPercent = clientY / innerHeight;
-
-      // Mouse position checks relative to window dimensions
-      if (xPercent < 0.35) {
-        avatar.src = images.left;
-      } else if (xPercent > 0.65) {
-        avatar.src = images.right;
-      } else if (yPercent < 0.35) {
-        avatar.src = images.up;
-      } else if (yPercent > 0.65) {
-        avatar.src = images.down;
-      } else {
-        avatar.src = images.center;
-      }
-    });
-  </script>
-  <footer >
-    <span >© 2026 Amir Fouad</span>
-    <a href="#home">Back to top ↑</a>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
